@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Kiosko ACOMI del Pasaje Artesanal de Chivay (provincia de Caylloma, Arequipa). Bordados hechos a mano para la danza del Wititi: polleras, corpiños, camisas y sombreros montera bordados. Mercadillo 2026.">
+  <title>Kiosko ACOMI · Bordados del Wititi — Pasaje Artesanal de Chivay</title>
+  <link rel="stylesheet" href="assets/css/styles.css">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='20' fill='%23b4441c'/><text x='50' y='68' font-size='52' text-anchor='middle' fill='%23fff6e6' font-family='Arial Black'>A</text></svg>">
+</head>
+<body>
+  <a class="skip-link" href="#catalogo">Saltar al catálogo</a>
+
+  <!-- ===== HEADER ===== -->
+  <header class="header">
+    <div class="container header__inner">
+      <a href="#inicio" class="logo" aria-label="Kiosko ACOMI Pasaje Artesanal - Inicio">
+        <span class="logo__icon">A</span>
+        <span class="logo__text">KIOSKO <em>ACOMI</em><small>Pasaje Artesanal · Chivay</small></span>
+      </a>
+
+      <button class="menu-btn" id="menuBtn" aria-label="Abrir menú" aria-expanded="false" aria-controls="nav">
+        <span></span><span></span><span></span>
+      </button>
+
+      <nav class="nav" id="nav" aria-label="Navegación principal">
+        <a href="#inicio" class="nav__link">Inicio</a>
+        <a href="#catalogo" class="nav__link">Bordados</a>
+        <a href="#artesanos" class="nav__link">Bordadoras</a>
+        <a href="#mercado" class="nav__link">Pasaje Artesanal</a>
+        <a href="#catalogo" class="nav__link" id="favLink">♥ Favoritos (<span id="favCount">0</span>)</a>
+        <button class="nav__link nav__link--cta" id="cartBtn">🧺 Mi pedido (<span id="cartCount">0</span>)</button>
+      </nav>
+    </div>
+  </header>
+
+  <!-- ===== HERO ===== -->
+  <section class="hero" id="inicio">
+    <div class="container hero__inner">
+      <div class="hero__content">
+        <p class="badge">✦ Pasaje Artesanal · Chivay · Provincia de Caylloma</p>
+        <h1>Bordados del <span class="text-gradient">Wititi</span><br>hechos a mano<br>en el Colca</h1>
+        <p class="hero__subtitle">
+          Polleras, corpiños, camisas y sombreros montera bordados a mano por las
+          bordadoras de la provincia de Caylloma para la danza del Wititi, patrimonio
+          cultural del Perú y de la humanidad.
+        </p>
+        <div class="hero__actions">
+          <a href="#catalogo" class="btn btn--primary">Ver bordados</a>
+          <a href="#mercado" class="btn btn--ghost">Visítanos en el pasaje ↓</a>
+        </div>
+        <dl class="hero__stats">
+          <div><dt>100%</dt><dd>bordado a mano</dd></div>
+          <div><dt>2015</dt><dd>Wititi, patrimonio UNESCO</dd></div>
+          <div><dt>Caylloma</dt><dd>nuestra provincia</dd></div>
+        </dl>
+      </div>
+
+      <div class="hero__visual">
+        <svg class="hero-scene" viewBox="0 0 560 420" role="img" aria-label="Ilustración de las terrazas del Valle del Colca con el sol andino">
+          <defs>
+            <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0" stop-color="#f3cfe0"/><stop offset="1" stop-color="#f7e3c3"/>
+            </linearGradient>
+          </defs>
+          <rect width="560" height="420" rx="24" fill="url(#sky)"/>
+          <circle cx="440" cy="92" r="52" fill="#e8a33d"/>
+          <circle cx="440" cy="92" r="72" fill="none" stroke="#e8a33d" stroke-opacity=".4" stroke-width="4"/>
+          <path d="M0,120 L120,60 L230,112 L330,52 L430,108 L560,64 L560,180 L0,180 Z" fill="#8a5a34" opacity=".55"/>
+          <g>
+            <path d="M0,196 Q140,168 280,192 T560,188 L560,420 L0,420 Z" fill="#c2185b" opacity=".85"/>
+            <path d="M0,238 Q150,210 290,234 T560,230 L560,420 L0,420 Z" fill="#a9713a"/>
+            <path d="M0,284 Q160,256 300,280 T560,276 L560,420 L0,420 Z" fill="#0f766e" opacity=".8"/>
+            <path d="M0,334 Q170,306 310,330 T560,326 L560,420 L0,420 Z" fill="#6d4525"/>
+          </g>
+          <g stroke="#f7e3c3" stroke-width="4" fill="none" opacity=".8">
+            <path d="M0,238 Q150,210 290,234 T560,230"/>
+            <path d="M0,284 Q160,256 300,280 T560,276"/>
+            <path d="M0,334 Q170,306 310,330 T560,326"/>
+          </g>
+          <g>
+            <circle cx="120" cy="300" r="14" fill="#ff5c8a"/><circle cx="160" cy="316" r="11" fill="#e3a81c"/><circle cx="96" cy="322" r="10" fill="#fff6e6"/>
+            <circle cx="430" cy="306" r="13" fill="#0f766e"/><circle cx="466" cy="322" r="10" fill="#ff5c8a"/><circle cx="398" cy="326" r="9" fill="#e3a81c"/>
+          </g>
+        </svg>
+        <p class="hero__caption">Terrazas del Valle del Colca, cuna de la danza del Wititi.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== MARQUEE ===== -->
+  <div class="marquee" aria-hidden="true">
+    <div class="marquee__track" id="marqueeTrack"></div>
+  </div>
+
+  <!-- ===== CATÁLOGO ===== -->
+  <main class="section" id="catalogo">
+    <div class="container">
+      <div class="section__head">
+        <p class="eyebrow">Trajes bordados</p>
+        <h2>Bordados para el Wititi</h2>
+        <p class="section__desc">Polleras, corpiños, camisas y sombreros montera bordados a mano en la provincia de Caylloma. Busca, filtra y arma tu pedido: el catálogo se genera desde <code>data.js</code>.</p>
+      </div>
+
+      <div class="toolbar">
+        <label class="search">
+          <span class="sr-only">Buscar bordado</span>
+          <span class="search__icon">⌕</span>
+          <input type="search" id="searchInput" placeholder="Buscar: pollera, corpiño, camisa, montera, lentejuelas…" autocomplete="off">
+        </label>
+
+        <label class="select-wrap">
+          <span class="sr-only">Ordenar por</span>
+          <select id="sortSelect" aria-label="Ordenar catálogo">
+            <option value="rating">Mejor valorados</option>
+            <option value="price-asc">Precio: menor a mayor</option>
+            <option value="price-desc">Precio: mayor a menor</option>
+            <option value="name">A – Z</option>
+          </select>
+        </label>
+
+        <label class="toggle">
+          <input type="checkbox" id="favToggle">
+          <span>Solo favoritos ♥</span>
+        </label>
+      </div>
+
+      <div class="filters" id="categoryFilters" role="group" aria-label="Filtrar por tipo de prenda"></div>
+
+      <p class="results-info" id="resultsInfo" aria-live="polite"></p>
+      <div class="grid" id="productsGrid"></div>
+      <div class="empty-state" id="emptyState" hidden>
+        <p class="empty-state__icon">🧵</p>
+        <h3>Sin resultados</h3>
+        <p>No encontramos bordados con ese criterio. Prueba con otra palabra o limpia los filtros.</p>
+        <button class="btn btn--primary" id="clearFilters">Limpiar filtros</button>
+      </div>
+    </div>
+  </main>
+
+  <!-- ===== DESTACADO ===== -->
+  <section class="section section--featured" id="destacado">
+    <div class="container featured">
+      <div class="featured__visual">
+        <img src="assets/img/products/pollera-bordada-flor-del-colca.svg" alt="Pollera bordada Flor del Colca para la danza del Wititi" loading="lazy">
+      </div>
+      <div class="featured__info">
+        <p class="eyebrow">★ Pieza destacada</p>
+        <h2>Pollera «Flor del Colca»</h2>
+        <p>
+          La pollera estrella de la comparsa: bordada a mano durante semanas con flores
+          del valle, lentejuelas y mostacillas que brillan al girar. Amplia y liviana,
+          pensada para danzar el wititi de principio a fin.
+        </p>
+        <ul class="featured__list">
+          <li>✓ Bordado a mano: banda celeste con flores y picaflor</li>
+          <li>✓ Trenza de lentejuela dorada y mostacillas de colores</li>
+          <li>✓ Tallas y colores a medida para tu comparsa</li>
+          <li>✓ Hecha por bordadoras de Yanque, Caylloma</li>
+        </ul>
+        <div class="featured__actions">
+          <button class="btn btn--primary" data-open-product="1">Ver ficha y pedir</button>
+          <span class="price price--big">S/ 320 <s>S/ 380</s></span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== ASÍ BORDAMOS (detalle) ===== -->
+  <section class="section detalle" aria-labelledby="detalleTitle">
+    <div class="container">
+      <div class="section__head">
+        <p class="eyebrow">Así bordamos</p>
+        <h2 id="detalleTitle">Flores y picaflores, hilo a hilo</h2>
+        <p class="section__desc">Este es el bordado de nuestras polleras, corpiños, camisas y monteras: banda celeste bordada en hilo, flores de colores, el picaflor andino y la trenza de lentejuela dorada. El mismo estilo en casi toda la indumentaria del wititi.</p>
+      </div>
+      <figure class="detalle__figure">
+        <img src="assets/img/products/detalle-bordado.svg" alt="Detalle del bordado artesanal: banda celeste con flores concéntricas y picaflor bordado, con trenza de lentejuela dorada" loading="lazy">
+        <figcaption>Detalle del bordado en pollera de wititi: flores, picaflor y lentejuela dorada sobre banda celeste.</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- ===== BORDADORAS ===== -->
+  <section class="section" id="artesanos">
+    <div class="container">
+      <div class="section__head">
+        <p class="eyebrow">Nuestras bordadoras</p>
+        <h2>Manos de Caylloma, orgullo colqueño</h2>
+        <p class="section__desc">En el Pasaje Artesanal bordamos las prendas de la danza del Wititi como se hizo siempre: a mano, en familia, sin prisa. Compras directo a quien borda tu traje.</p>
+      </div>
+      <div class="cards-3">
+        <article class="info-card">
+          <span class="info-card__icon">🧵</span>
+          <h3>Bordado a mano</h3>
+          <p>Hilo, lentejuela y mostacilla cosidos punto a punto. Una pollera completa puede tomar varias semanas de trabajo.</p>
+        </article>
+        <article class="info-card">
+          <span class="info-card__icon">🌸</span>
+          <h3>Diseños del Wititi</h3>
+          <p>Flores del Colca, soles andinos, cóndores y grecas del valle: cada comparsa lleva sus colores y su historia bordada.</p>
+        </article>
+        <article class="info-card">
+          <span class="info-card__icon">✂️</span>
+          <h3>A medida</h3>
+          <p>Polleras, corpiños, camisas y monteras en tu talla y tus colores de comparsa. Encargos y conjuntos completos todo el año.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== PASAJE ARTESANAL + CONTACTO ===== -->
+  <section class="section section--market" id="mercado">
+    <div class="container market-grid">
+      <div class="market-card">
+        <p class="eyebrow">Pasaje Artesanal · Mercadillo 2026</p>
+        <h2>Visítanos en Chivay</h2>
+        <ul class="market-list">
+          <li>📍 <strong>Ubicación:</strong> Pasaje Artesanal del mercadillo, distrito de Chivay, provincia de Caylloma — Arequipa</li>
+          <li>🕘 <strong>Horario:</strong> lunes a domingo · 8:00 a.m. – 6:00 p.m.</li>
+          <li>💃 <strong>Especialidad:</strong> trajes bordados para la danza del Wititi (pollera, corpiño, camisa y montera)</li>
+          <li>📦 <strong>Envíos:</strong> a todo el Perú por courier, coordina tu pedido por WhatsApp</li>
+          <li>💳 <strong>Pagos:</strong> efectivo, Yape y tarjeta en el kiosko</li>
+        </ul>
+        <p class="market-note">¿Vienes por la fiesta del Wititi o por el Colca? Pasa al kiosko: ves el bastidor en vivo y encargas tu traje a medida.</p>
+        <a class="btn btn--ghost" href="https://www.google.com/maps/search/?api=1&query=Chivay,+Colca,+Caylloma,+Arequipa,+Peru" target="_blank" rel="noopener">Cómo llegar a Chivay ↗</a>
+      </div>
+
+      <form class="contact-card" id="contactForm" novalidate>
+        <h3>Encarga tu traje de wititi</h3>
+        <p>Cuéntanos qué prenda buscas, tu talla y los colores de tu comparsa.</p>
+        <label>Tu nombre
+          <input type="text" id="nameInput" placeholder="Ej.: Rosa Huamani" required>
+        </label>
+        <label>WhatsApp o correo
+          <input type="text" id="contactInput" placeholder="Ej.: 987 654 321" required>
+        </label>
+        <label>Mensaje
+          <textarea id="messageInput" rows="3" placeholder="Quiero una pollera bordada fucsia talla M para la comparsa…" required></textarea>
+        </label>
+        <button type="submit" class="btn btn--primary">Enviar consulta</button>
+        <p class="form-msg" id="formMsg" role="status"></p>
+      </form>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer">
+    <div class="container footer__inner">
+      <div>
+        <a href="#inicio" class="logo"><span class="logo__icon">A</span><span class="logo__text">KIOSKO <em>ACOMI</em><small>Pasaje Artesanal · Chivay</small></span></a>
+        <p>Kiosko de bordados del Pasaje Artesanal de Chivay, provincia de Caylloma — Valle del Colca, Arequipa. Polleras, corpiños, camisas y monteras para la danza del Wititi, hechos a mano.</p>
+      </div>
+      <nav aria-label="Enlaces del pie">
+        <a href="#catalogo">Bordados</a>
+        <a href="#artesanos">Bordadoras</a>
+        <a href="#mercado">Pasaje Artesanal</a>
+      </nav>
+      <p class="footer__copy">© <span id="year"></span> Kiosko ACOMI · Pasaje Artesanal, Chivay. Bordado con ♥ en Caylloma.</p>
+    </div>
+  </footer>
+
+  <!-- ===== MODAL DE PRODUCTO ===== -->
+  <div class="modal" id="productModal" hidden role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal__backdrop" data-close></div>
+    <article class="modal__card">
+      <button class="modal__close" data-close aria-label="Cerrar detalle">✕</button>
+      <div class="modal__media" id="modalMedia"></div>
+      <div class="modal__body">
+        <p class="eyebrow" id="modalMeta"></p>
+        <h3 id="modalTitle"></h3>
+        <p class="modal__rating" id="modalRating"></p>
+        <p class="modal__price" id="modalPrice"></p>
+        <p id="modalDesc"></p>
+        <dl class="modal__specs" id="modalSpecs"></dl>
+        <div class="modal__tags" id="modalTags"></div>
+        <div class="modal__actions">
+          <button class="btn btn--primary" id="modalAddBtn">🧺 Agregar al pedido</button>
+          <button class="btn btn--ghost" id="modalFavBtn">♡ Favorito</button>
+        </div>
+      </div>
+    </article>
+  </div>
+
+  <!-- ===== PANEL DE PEDIDO ===== -->
+  <div class="drawer" id="cartDrawer" hidden role="dialog" aria-modal="true" aria-label="Mi pedido">
+    <div class="drawer__backdrop" data-close-cart></div>
+    <aside class="drawer__panel">
+      <header class="drawer__head">
+        <h3>🧺 Mi pedido</h3>
+        <button class="drawer__close" data-close-cart aria-label="Cerrar pedido">✕</button>
+      </header>
+      <div class="drawer__items" id="cartItems"></div>
+      <footer class="drawer__foot">
+        <p class="drawer__total"><span>Total</span><strong id="cartTotal">S/ 0.00</strong></p>
+        <a class="btn btn--primary drawer__checkout" id="checkoutBtn" href="#" target="_blank" rel="noopener">Enviar pedido por WhatsApp</a>
+        <p class="drawer__note">El pago, la talla y el envío se coordinan por WhatsApp. También puedes recoger tu bordado en el kiosko del Pasaje Artesanal de Chivay.</p>
+      </footer>
+    </aside>
+  </div>
+
+  <button class="to-top" id="toTop" aria-label="Volver arriba">↑</button>
+
+  <!-- Escalable: 1) agregá bordados en data.js  2) la lógica vive en main.js -->
+  <script src="assets/js/data.js"></script>
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
