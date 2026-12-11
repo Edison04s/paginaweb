@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="600" viewBox="0 0 800 600" role="img" aria-label="Ilustración de Montera bordada con mostacillas con bordados de flores y picaflor">
+  <title>Montera bordada con mostacillas — Bordados de wititi, Chivay</title>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#f4eefb"/><stop offset="1" stop-color="#d9c9f0"/>
+    </linearGradient>
+    <radialGradient id="sun" cx=".5" cy=".5" r=".5">
+      <stop offset="0" stop-color="#ffffff" stop-opacity=".8"/>
+      <stop offset="1" stop-color="#ffffff" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#bg)"/>
+  <rect width="800" height="34" fill="#3a2030"/>
+  <polygon points="0,0 20,22 40,0 40,10 20,32 0,10" fill="#e3a81c" opacity=".9"/><polygon points="40,0 60,22 80,0 80,10 60,32 40,10" fill="#1565c0" opacity=".9"/><polygon points="80,0 100,22 120,0 120,10 100,32 80,10" fill="#e3a81c" opacity=".9"/><polygon points="120,0 140,22 160,0 160,10 140,32 120,10" fill="#1565c0" opacity=".9"/><polygon points="160,0 180,22 200,0 200,10 180,32 160,10" fill="#e3a81c" opacity=".9"/><polygon points="200,0 220,22 240,0 240,10 220,32 200,10" fill="#1565c0" opacity=".9"/><polygon points="240,0 260,22 280,0 280,10 260,32 240,10" fill="#e3a81c" opacity=".9"/><polygon points="280,0 300,22 320,0 320,10 300,32 280,10" fill="#1565c0" opacity=".9"/><polygon points="320,0 340,22 360,0 360,10 340,32 320,10" fill="#e3a81c" opacity=".9"/><polygon points="360,0 380,22 400,0 400,10 380,32 360,10" fill="#1565c0" opacity=".9"/><polygon points="400,0 420,22 440,0 440,10 420,32 400,10" fill="#e3a81c" opacity=".9"/><polygon points="440,0 460,22 480,0 480,10 460,32 440,10" fill="#1565c0" opacity=".9"/><polygon points="480,0 500,22 520,0 520,10 500,32 480,10" fill="#e3a81c" opacity=".9"/><polygon points="520,0 540,22 560,0 560,10 540,32 520,10" fill="#1565c0" opacity=".9"/><polygon points="560,0 580,22 600,0 600,10 580,32 560,10" fill="#e3a81c" opacity=".9"/><polygon points="600,0 620,22 640,0 640,10 620,32 600,10" fill="#1565c0" opacity=".9"/><polygon points="640,0 660,22 680,0 680,10 660,32 640,10" fill="#e3a81c" opacity=".9"/><polygon points="680,0 700,22 720,0 720,10 700,32 680,10" fill="#1565c0" opacity=".9"/><polygon points="720,0 740,22 760,0 760,10 740,32 720,10" fill="#e3a81c" opacity=".9"/><polygon points="760,0 780,22 800,0 800,10 780,32 760,10" fill="#1565c0" opacity=".9"/>
+  <circle cx="400" cy="302" r="222" fill="url(#sun)"/>
+  <circle cx="400" cy="302" r="188" fill="none" stroke="#1565c0" stroke-opacity=".4" stroke-width="3"/>
+  <ellipse cx="400" cy="484" rx="255" ry="22" fill="#000" opacity=".10"/>
+  <g transform="translate(400,308)">
+  <ellipse cx="0" cy="68" rx="200" ry="52" fill="#1565c0" stroke="#3a2030" stroke-width="5"/>
+  <path d="M-128,54 A128 128 0 0 1 128,54 L128,68 A128 52 0 0 1 -128,68 Z" fill="#1565c0" stroke="#3a2030" stroke-width="5"/>
+  <polygon points="-126,16 126,16 132,54 -132,54" fill="#a8d8ea" stroke="#c1272d" stroke-width="4"/>
+  <circle cx="-118.0" cy="22" r="10" fill="#f6c945" fill-opacity=".35" stroke="#b8860b" stroke-width="4"/><circle cx="-98.3" cy="22" r="10" fill="#f6c945" fill-opacity=".35" stroke="#b8860b" stroke-width="4"/><circle cx="-78.7" cy="22" r="10" fill="#f6c945" fill-opacity=".35" stroke="#b8860b" stroke-width="4"/><circle cx="-59.0" cy="22" r="10" fill="#f6c945" fill-opacity=".35" stroke="#b8860b" stroke-width="4"/><circle cx="-39.3" cy="22" r="10" fill="#f6c945" fill-opacity=".35" stroke="#b8860b" stroke-width="4"/><circle cx="-19.7" cy="22" r="10" fill="#f6c945" fill-opacity=".35" stroke="#b8860b" stroke-width="4"/><circle cx="0.0" cy="22" r="10" fill="#f6c945" fill-opacity=".35" stroke="#b8860b" stroke-width="4"/><circle cx="19.7" cy="22" r="10" fill="#f6c945" fill-opacity=".35" stroke="#b8860b" stroke-width="4"/><circle cx="39.3" cy="22" r="10" fill="#f6c945" fill-opacity=".35" stroke="#b8860b" stroke-width="4"/><circle cx="59.0" cy="22" r="10" fill="#f6c945" fill-opacity=".35" stroke="#b8860b" stroke-width="4"/><circle cx="78.7" cy="22" r="10" fill="#f6c945" fill-opacity=".35" stroke="#b8860b" stroke-width="4"/><circle cx="98.3" cy="22" r="10" fill="#f6c945" fill-opacity=".35" stroke="#b8860b" stroke-width="4"/><circle cx="118.0" cy="22" r="10" fill="#f6c945" fill-opacity=".35" stroke="#b8860b" stroke-width="4"/>
+  <circle cx="-58.1" cy="38.0" r="6.5" fill="#c1272d"/><circle cx="-62.1" cy="47.9" r="6.5" fill="#c1272d"/><circle cx="-72.0" cy="51.9" r="6.5" fill="#c1272d"/><circle cx="-81.9" cy="47.9" r="6.5" fill="#c1272d"/><circle cx="-85.9" cy="38.0" r="6.5" fill="#c1272d"/><circle cx="-81.9" cy="28.1" r="6.5" fill="#c1272d"/><circle cx="-72.0" cy="24.1" r="6.5" fill="#c1272d"/><circle cx="-62.1" cy="28.1" r="6.5" fill="#c1272d"/>
+    <circle cx="-72" cy="38" r="11.9" fill="#ffffff"/>
+    <circle cx="-72" cy="38" r="7.8" fill="#e3a81c"/>
+    <circle cx="-72" cy="38" r="4.1" fill="#c1272d"/><circle cx="16.4" cy="36.0" r="7.6" fill="#1d9e4b"/><circle cx="11.6" cy="47.6" r="7.6" fill="#1d9e4b"/><circle cx="0.0" cy="52.4" r="7.6" fill="#1d9e4b"/><circle cx="-11.6" cy="47.6" r="7.6" fill="#1d9e4b"/><circle cx="-16.4" cy="36.0" r="7.6" fill="#1d9e4b"/><circle cx="-11.6" cy="24.4" r="7.6" fill="#1d9e4b"/><circle cx="-0.0" cy="19.6" r="7.6" fill="#1d9e4b"/><circle cx="11.6" cy="24.4" r="7.6" fill="#1d9e4b"/>
+    <circle cx="0" cy="36" r="14.0" fill="#ffffff"/>
+    <circle cx="0" cy="36" r="9.2" fill="#e3a81c"/>
+    <circle cx="0" cy="36" r="4.8" fill="#c1272d"/><circle cx="85.9" cy="38.0" r="6.5" fill="#0f766e"/><circle cx="81.9" cy="47.9" r="6.5" fill="#0f766e"/><circle cx="72.0" cy="51.9" r="6.5" fill="#0f766e"/><circle cx="62.1" cy="47.9" r="6.5" fill="#0f766e"/><circle cx="58.1" cy="38.0" r="6.5" fill="#0f766e"/><circle cx="62.1" cy="28.1" r="6.5" fill="#0f766e"/><circle cx="72.0" cy="24.1" r="6.5" fill="#0f766e"/><circle cx="81.9" cy="28.1" r="6.5" fill="#0f766e"/>
+    <circle cx="72" cy="38" r="11.9" fill="#ffffff"/>
+    <circle cx="72" cy="38" r="7.8" fill="#1565c0"/>
+    <circle cx="72" cy="38" r="4.1" fill="#e3a81c"/>
+  <circle cx="-160.0" cy="70" r="5" fill="#e3a81c"/><circle cx="-137.1" cy="70" r="5" fill="#e3a81c"/><circle cx="-114.3" cy="70" r="5" fill="#e3a81c"/><circle cx="-91.4" cy="70" r="5" fill="#e3a81c"/><circle cx="-68.6" cy="70" r="5" fill="#e3a81c"/><circle cx="-45.7" cy="70" r="5" fill="#e3a81c"/><circle cx="-22.9" cy="70" r="5" fill="#e3a81c"/><circle cx="0.0" cy="70" r="5" fill="#e3a81c"/><circle cx="22.9" cy="70" r="5" fill="#e3a81c"/><circle cx="45.7" cy="70" r="5" fill="#e3a81c"/><circle cx="68.6" cy="70" r="5" fill="#e3a81c"/><circle cx="91.4" cy="70" r="5" fill="#e3a81c"/><circle cx="114.3" cy="70" r="5" fill="#e3a81c"/><circle cx="137.1" cy="70" r="5" fill="#e3a81c"/><circle cx="160.0" cy="70" r="5" fill="#e3a81c"/></g>
+  <rect y="516" width="800" height="84" fill="#3a2030"/>
+  <text x="400" y="562" text-anchor="middle" font-family="Arial, sans-serif" font-size="24" font-weight="bold" letter-spacing="3" fill="#fffdf5">BORDADO CON MOSTACILLAS DE COLORES</text>
+</svg>
